@@ -1,15 +1,20 @@
+
 import './App.css'
 
 function App() {
   return (
     <div className="container">
-      <h1>Dockerized React Application</h1>
+      <h1>Automated CI/CD Deployment</h1>
       <h2>Cloud Computing / DevOps Project</h2>
-      <p>
-        This React application is running inside
-        a Docker container.
-      </p>
-      <p>Built with React, Vite and Docker.</p>
+
+      <p>Successfully deployed automatically using Jenkins.</p>
+
+      <p>Built with React, Docker, GitHub and Jenkins.</p>
+
+      <h3>Muhammad Saim Ul Haq</h3>
+      <p>24SP-006-CS</p>
+
+      <p>Version 2.0</p>
     </div>
   )
 }
